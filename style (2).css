@@ -1,0 +1,732 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700;800&family=Roboto+Condensed:wght@600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    color: #fff;
+    background: #20316b;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+.header {
+    padding-top: 72px;
+}
+
+.menu {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 72px;
+    padding: 0 50px;
+    background: #20316b;
+    border-top: 1px solid rgba(255, 255, 255, .45);
+}
+
+.navbar {
+    display: grid;
+    grid-template-columns: 180px 104px 194px;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar a:not(.logo) {
+    display: block;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.navbar a:not(.logo):hover {
+    color: #ffd110;
+}
+
+.logo {
+    display: block;
+    width: 104px;
+    height: 48px;
+}
+
+.logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+#menu,
+.menu label {
+    display: none;
+}
+
+.header-content {
+    display: grid;
+    grid-template-columns: 56.5% 43.5%;
+    height: 370px;
+    background: #202f62;
+}
+
+.header-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 38px;
+    text-align: center;
+    background: #202f62;
+}
+
+.header-info h1 {
+    max-width: 380px;
+    margin-bottom: 36px;
+    color: #ffd110;
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+.header-info p {
+    max-width: 370px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+.header-visual {
+    position: relative;
+    min-width: 0;
+    height: 370px;
+    overflow: hidden;
+}
+
+.header-visual::before {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: clamp(80px, 16vw, 190px);
+    background: linear-gradient(90deg, #202f62 0%, rgba(32, 47, 98, .86) 32%, rgba(32, 47, 98, 0) 100%);
+    content: '';
+    pointer-events: none;
+}
+
+.img-1 {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 54% center;
+    transition: opacity .8s ease;
+}
+
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    opacity: 0;
+    transition: opacity .8s ease;
+}
+
+.banner-current {
+    opacity: 1;
+}
+
+.btn-1,
+.btn-2 {
+    position: absolute;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 92px;
+    height: 27px;
+    padding: 0 20px;
+    border-radius: 20px;
+    background: #ffd110;
+    color: #17285f;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.btn-1 {
+    right: 53px;
+    bottom: 21px;
+}
+
+.btn-1:hover,
+.btn-2:hover {
+    background: #fff;
+}
+
+.moments-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 94px;
+    padding: 12px 40px;
+    background: #20316b;
+    text-align: center;
+}
+
+.moments-heading h2 {
+    color: #ffd110;
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.snowflake {
+    color: #76a8d7;
+    font-family: Georgia, serif;
+    font-size: 54px;
+    line-height: 1;
+}
+
+.gallery-feature {
+    position: relative;
+    height: 400px;
+    overflow: hidden;
+}
+
+.img-2 {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 39%;
+    transition: opacity .8s ease;
+}
+
+.btn-2 {
+    bottom: 20px;
+    left: 42px;
+}
+
+.passengers {
+    position: relative;
+    min-height: 470px;
+    padding: 38px 24px 150px;
+    overflow: hidden;
+    background: linear-gradient(145deg, #263970, #1a285e 72%);
+}
+
+.passengers::after {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 12px;
+    background: #79b4e1;
+    content: '';
+}
+
+.passengers h2 {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 38px;
+    color: #fff;
+    font-family: 'Roboto Condensed', sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.passengers-gallery {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(18px, 4vw, 36px);
+    width: min(100%, 540px);
+    margin: 0 auto;
+}
+
+.passengers-carousel {
+    position: relative;
+    z-index: 1;
+    width: min(100%, 700px);
+    margin: 0 auto;
+}
+
+.passengers-carousel .passengers-gallery {
+    width: min(100%, 540px);
+}
+
+.passenger-arrow {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border: 2px solid #ffd110;
+    border-radius: 50%;
+    background: #182556;
+    color: #ffd110;
+    font-size: 19px;
+    cursor: pointer;
+    transform: translateY(-50%);
+    transition: background-color .2s ease, color .2s ease;
+}
+
+.passenger-arrow:hover,
+.passenger-arrow:focus-visible {
+    background: #ffd110;
+    color: #182556;
+}
+
+.passenger-arrow:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+
+.passenger-arrow-prev {
+    left: 0;
+}
+
+.passenger-arrow-next {
+    right: 0;
+}
+
+.passenger-card {
+    aspect-ratio: .72;
+    padding: 12px;
+    overflow: hidden;
+    background: #ffd110;
+    clip-path: polygon(0 8%, 12% 8%, 12% 0, 88% 0, 88% 8%, 100% 8%, 100% 92%, 88% 92%, 88% 100%, 12% 100%, 12% 92%, 0 92%);
+}
+
+.passenger-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+    clip-path: polygon(0 8%, 12% 8%, 12% 0, 88% 0, 88% 8%, 100% 8%, 100% 92%, 88% 92%, 88% 100%, 12% 100%, 12% 92%, 0 92%);
+}
+
+.passengers-snowflake {
+    position: absolute;
+    z-index: 2;
+    color: #76a8d7;
+    font-family: Georgia, serif;
+    font-size: 48px;
+    line-height: 1;
+}
+
+.passengers-snowflake-top {
+    top: 24px;
+    right: 8%;
+}
+
+.passengers-snowflake-left {
+    bottom: 112px;
+    left: -12px;
+}
+
+.passengers-snowflake-right {
+    right: -14px;
+    bottom: 265px;
+}
+
+.train-illustration {
+    position: absolute;
+    z-index: 0;
+    right: -24px;
+    bottom: 0;
+    width: clamp(280px, 48vw, 560px);
+    height: auto;
+    opacity: .72;
+    transform: translateY(20.8%);
+    pointer-events: none;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 42px;
+    background: #182556;
+}
+
+.footer h3 {
+    color: #ffd110;
+    font-family: 'Fraunces', Georgia, serif;
+}
+
+.footer h3 img {
+    display: block;
+    width: 120px;
+    height: auto;
+}
+
+.footer ul {
+    display: flex;
+    gap: 24px;
+}
+
+.footer a {
+    color: #fff;
+    font-weight: 700;
+}
+
+.snowfall {
+    position: fixed;
+    z-index: 20;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.falling-snowflake {
+    position: absolute;
+    top: -12px;
+    left: var(--snow-left);
+    color: rgba(255, 255, 255, .82);
+    font-size: var(--snow-size);
+    line-height: 1;
+    opacity: var(--snow-opacity);
+    animation: snowfall var(--snow-duration) linear var(--snow-delay) infinite;
+}
+
+@keyframes snowfall {
+    to {
+        transform: translate3d(var(--snow-drift), 110vh, 0) rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+@media (min-width: 1000px) {
+    .header {
+        padding-top: clamp(72px, 6vw, 100px);
+    }
+
+    .menu {
+        height: clamp(72px, 6vw, 100px);
+        padding-right: clamp(50px, 5vw, 90px);
+        padding-left: clamp(50px, 5vw, 90px);
+    }
+
+    .navbar {
+        grid-template-columns: clamp(200px, 17vw, 260px) clamp(104px, 9vw, 145px) clamp(200px, 17vw, 260px);
+    }
+
+    .navbar a:not(.logo) {
+        font-size: clamp(18px, 1.5vw, 25px);
+    }
+
+    .logo {
+        width: clamp(104px, 9vw, 145px);
+        height: clamp(48px, 4.5vw, 68px);
+    }
+
+    .header-content {
+        height: clamp(500px, 42vw, 700px);
+    }
+
+    .header-info {
+        padding: clamp(40px, 5vw, 88px);
+    }
+
+    .header-info h1 {
+        max-width: min(700px, 90%);
+        margin-bottom: clamp(24px, 3vw, 48px);
+        font-size: clamp(42px, 4vw, 64px);
+    }
+
+    .header-info p {
+        max-width: 620px;
+        font-size: clamp(20px, 1.5vw, 26px);
+    }
+
+    .header-visual {
+        height: 100%;
+    }
+
+    .btn-1,
+    .btn-2 {
+        min-width: clamp(110px, 9vw, 150px);
+        height: clamp(36px, 3vw, 48px);
+        font-size: clamp(16px, 1.2vw, 20px);
+    }
+
+    .btn-1 {
+        right: clamp(40px, 5vw, 80px);
+        bottom: clamp(28px, 3vw, 48px);
+    }
+
+    .moments-heading {
+        min-height: clamp(110px, 10vw, 160px);
+        padding-right: clamp(50px, 6vw, 100px);
+        padding-left: clamp(50px, 6vw, 100px);
+    }
+
+    .moments-heading h2 {
+        font-size: clamp(28px, 2.3vw, 38px);
+    }
+
+    .snowflake {
+        font-size: clamp(64px, 6vw, 92px);
+    }
+
+    .gallery-feature {
+        height: clamp(520px, 46vw, 780px);
+    }
+
+    .passengers {
+        min-height: clamp(500px, 42vw, 700px);
+        padding-top: clamp(42px, 4vw, 68px);
+        padding-bottom: clamp(140px, 10vw, 180px);
+    }
+
+    .passengers h2 {
+        margin-bottom: clamp(40px, 4vw, 64px);
+        font-size: clamp(38px, 3.2vw, 52px);
+    }
+
+    .passengers-gallery {
+        width: min(100%, 800px);
+        gap: clamp(30px, 5vw, 72px);
+    }
+
+    .passengers-carousel {
+        width: min(100%, 940px);
+    }
+
+    .passengers-carousel .passengers-gallery {
+        width: min(100%, 800px);
+    }
+
+    .passenger-card {
+        padding: clamp(12px, 1.4vw, 20px);
+    }
+
+    .passengers-snowflake {
+        font-size: clamp(56px, 5vw, 80px);
+    }
+
+    .train-illustration {
+        width: clamp(320px, 42vw, 560px);
+    }
+
+    .btn-2 {
+        bottom: clamp(28px, 3vw, 48px);
+        left: clamp(42px, 5vw, 80px);
+    }
+
+    .footer {
+        padding: clamp(30px, 3vw, 50px) clamp(42px, 5vw, 80px);
+    }
+
+    .footer h3 img {
+        width: clamp(120px, 10vw, 160px);
+    }
+
+    .footer a {
+        font-size: clamp(16px, 1.2vw, 20px);
+    }
+}
+
+@media (max-width: 700px) {
+    .menu {
+        padding: 0 24px;
+    }
+
+    .navbar {
+        grid-template-columns: 1fr 90px 1fr;
+        gap: 18px;
+    }
+
+    .navbar a:not(.logo) {
+        font-size: 15px;
+    }
+
+    .logo {
+        width: 90px;
+    }
+
+    .moments-heading {
+        padding-right: 24px;
+        padding-left: 24px;
+    }
+}
+
+@media (max-width: 540px) {
+    .menu {
+        justify-content: center;
+        padding: 0 20px;
+    }
+
+    .menu label {
+        position: absolute;
+        right: 20px;
+        display: block;
+        width: 30px;
+        height: 30px;
+        cursor: pointer;
+    }
+
+    .menu-icon {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .navbar {
+        position: absolute;
+        top: 72px;
+        right: 0;
+        left: 0;
+        display: none;
+        grid-template-columns: 1fr 90px 1fr;
+        gap: 12px;
+        padding: 18px 20px;
+        background: #20316b;
+    }
+
+    #menu:checked ~ .navbar {
+        display: grid;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .navbar-right {
+        align-items: flex-end !important;
+    }
+
+    .header-content {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+
+    .header-info {
+        min-height: 245px;
+        padding: 28px 24px;
+        background: #202f62;
+    }
+
+    .header-info h1 {
+        margin-bottom: 18px;
+        font-size: 28px;
+    }
+
+    .header-visual {
+        height: 280px;
+    }
+
+    .header-visual::before {
+        display: none;
+    }
+
+    .moments-heading {
+        min-height: 90px;
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .moments-heading h2 {
+        font-size: 17px;
+    }
+
+    .snowflake {
+        font-size: 38px;
+    }
+
+    .gallery-feature {
+        height: 330px;
+    }
+
+    .passengers {
+        min-height: 400px;
+        padding: 30px 18px 70px;
+    }
+
+    .passengers h2 {
+        margin-bottom: 30px;
+        font-size: 28px;
+    }
+
+    .passengers-gallery {
+        gap: 12px;
+    }
+
+    .passengers-carousel {
+        width: calc(100% - 44px);
+    }
+
+    .passenger-arrow {
+        width: 34px;
+        height: 34px;
+        font-size: 15px;
+    }
+
+    .passenger-arrow-prev {
+        left: -40px;
+    }
+
+    .passenger-arrow-next {
+        right: -40px;
+    }
+
+    .passenger-card {
+        padding: 8px;
+    }
+
+    .passengers-snowflake {
+        font-size: 34px;
+    }
+
+    .train-illustration {
+        right: -30px;
+        bottom: 8px;
+        width: 220px;
+        opacity: .55;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+}

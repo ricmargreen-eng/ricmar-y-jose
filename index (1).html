@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polar Express</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="inicio">
+        <div class="menu container">
+            <input type="checkbox" id="menu">
+            <label for="menu"><img src="imagenes/menu.png" class="menu-icon" alt=""></label>
+            <nav class="navbar" aria-label="Navegación principal">
+              <ul class="navbar-left">
+                    <li><a href="#inicio">INICIO</a></li>
+                    <li><a href="#pasajeros">PASAJEROS</a></li>
+              </ul>
+              <a href="#inicio" class="logo" aria-label="Polar Express, inicio"><img src="imagenes/logo.png" alt="Polar Express"></a>
+              <ul class="navbar-right">
+                    <li><a href="#galeria">GALERÍA</a></li>
+                    <li><a href="#">COMUNIDAD</a></li>
+                </ul>
+            </nav> 
+        </div>
+        <div class="header-content">
+          <div class="header-info">
+            <h1>“Todos a Bordo hacia la Magia de la Navidad”</h1>
+            <p>Un viaje mágico a través de la Nochebuena directo al Polo Norte</p>
+          </div>
+          <div class="header-visual">
+            <img class="img-1" src="imagenes/banner-inicial.jpg" alt="El tren Polar Express y el niño en una noche nevada">
+            <a href="#pasajeros" class="btn-1">Leer Más</a>
+          </div>
+        </div>
+    </header>  
+        <section class="moments" id="galeria">
+        <div class="moments-heading">
+          <span class="snowflake" aria-hidden="true">❄</span>
+          <h2>Revive los Momentos Icónicos de<br> este Clásico Cinematográfico</h2>
+          <span class="snowflake" aria-hidden="true">❄</span>
+        </div>
+        <div class="gallery-feature">
+          <img class="img-2" src="imagenes/galeria-inicial.jpg" alt="El conductor del Polar Express en la estación">
+          <a href="#galeria" class="btn-2">Galería</a>
+        </div>
+      </section>  
+      <section class="passengers" id="pasajeros" aria-labelledby="passengers-title">
+        <span class="passengers-snowflake passengers-snowflake-top" aria-hidden="true">❄</span>
+        <h2 id="passengers-title">PASAJEROS</h2>
+        <div class="passengers-carousel">
+          <button class="passenger-arrow passenger-arrow-prev" type="button" aria-label="Ver pasajeros anteriores">
+            <span aria-hidden="true">&#10094;</span>
+          </button>
+          <div class="passengers-gallery">
+            <article class="passenger-card">
+              <img src="imagenes/pasajero-conductor.jpg" alt="El conductor del Polar Express">
+            </article>
+            <article class="passenger-card">
+              <img src="imagenes/pasajero-nino.jpg" alt="El niño pasajero del Polar Express">
+            </article>
+            <article class="passenger-card">
+              <img src="imagenes/santa-claus.jpg" alt="Santa Claus">
+            </article>
+          </div>
+          <button class="passenger-arrow passenger-arrow-next" type="button" aria-label="Ver pasajeros siguientes">
+            <span aria-hidden="true">&#10095;</span>
+          </button>
+        </div>
+        <img class="train-illustration" src="imagenes/tren.png" alt="" aria-hidden="true">
+        <span class="passengers-snowflake passengers-snowflake-left" aria-hidden="true">❄</span>
+        <span class="passengers-snowflake passengers-snowflake-right" aria-hidden="true">❄</span>
+      </section>
+      <footer class="footer container">
+        <h3><img src="imagenes/logo.png" alt="Polar Express"></h3>
+        <div class="links">
+          <ul>
+            <li><a href="#inicio">INICIO</a></li>
+            <li><a href="#pasajeros">PASAJEROS</a></li>
+            <li><a href="#galeria">GALERÍA</a></li>
+            <li><a href="#">COMUNIDAD</a></li>
+          </ul>
+        </div>
+</footer>            
+<script src="script.js"></script>
+</body>
+</html>
